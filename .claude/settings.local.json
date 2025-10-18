@@ -1,0 +1,23 @@
+{
+  "env": {
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "glm-4.5-air",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "glm-4.6",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "glm-4.6"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(claude mcp add:*)",
+      "mcp__zai-mcp-server__analyze_image",
+      "WebFetch(domain:github.com)",
+      "mcp__web-search-prime__webSearchPrime",
+      "Bash(echo:*)",
+      "Bash(claude config:*)",
+      "Bash(claude mcp list:*)",
+      "Bash(claude mcp reconnect:*)",
+      "Bash(claude mcp restart:*)",
+      "Bash(claude mcp remove:*)",
+      "Bash(npx:*)",
+      "Bash(npm search \"@modelcontextprotocol\")"
+    ]
+  }
+}
